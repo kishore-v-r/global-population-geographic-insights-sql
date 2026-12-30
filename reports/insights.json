@@ -1,0 +1,101 @@
+{
+  "kpis": {
+    "countries": 239,
+    "cities": 4079,
+    "language_rows": 984,
+    "distinct_languages": 458,
+    "world_population": 6078749450,
+    "listed_city_population": 1429559884,
+    "continents": 7,
+    "regions": 25
+  },
+  "listed_city_share_of_world_pct": 23.52,
+  "continent_population": {
+    "Asia": {
+      "population": 3705025700,
+      "share_pct": 60.95,
+      "countries": 51
+    },
+    "Africa": {
+      "population": 784475000,
+      "share_pct": 12.91,
+      "countries": 58
+    },
+    "Europe": {
+      "population": 730074600,
+      "share_pct": 12.01,
+      "countries": 46
+    },
+    "North America": {
+      "population": 482993000,
+      "share_pct": 7.95,
+      "countries": 37
+    },
+    "South America": {
+      "population": 345780000,
+      "share_pct": 5.69,
+      "countries": 14
+    },
+    "Oceania": {
+      "population": 30401150,
+      "share_pct": 0.5,
+      "countries": 28
+    },
+    "Antarctica": {
+      "population": 0,
+      "share_pct": 0.0,
+      "countries": 5
+    }
+  },
+  "most_populated_country": {
+    "country": "China",
+    "population": 1277558000,
+    "world_share_pct": 21.02
+  },
+  "second_most_populated_country": {
+    "country": "India",
+    "population": 1013662000,
+    "world_share_pct": 16.68
+  },
+  "most_populated_city": {
+    "city": "Mumbai (Bombay)",
+    "country": "India",
+    "population": 10500000
+  },
+  "top_language_by_speakers": {
+    "language": "Chinese",
+    "estimated_speakers": 1191843539,
+    "countries": 19
+  },
+  "trigger_audit_test": [
+    {
+      "table": "city",
+      "key": "99999",
+      "action": "INSERT",
+      "old": null,
+      "new": "Testville (IND): 123456"
+    },
+    {
+      "table": "city",
+      "key": "99999",
+      "action": "UPDATE",
+      "old": "123456",
+      "new": "130000"
+    },
+    {
+      "table": "country",
+      "key": "IND",
+      "action": "UPDATE",
+      "old": "1013662000",
+      "new": "1013662001"
+    },
+    {
+      "table": "city",
+      "key": "99999",
+      "action": "DELETE",
+      "old": "Testville (IND): 130000",
+      "new": null
+    }
+  ],
+  "dataset_vintage_note": "MySQL World Database sample data (Statistics Finland based); population figures are circa 2000, not current census values."
+}

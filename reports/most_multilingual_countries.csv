@@ -1,0 +1,21 @@
+Code,country,Continent,languages_listed,official_languages
+CAN,Canada,North America,12,2
+CHN,China,Asia,12,1
+IND,India,Asia,12,1
+RUS,Russian Federation,Europe,12,1
+USA,United States,North America,12,1
+ZAF,South Africa,Africa,11,4
+TZA,Tanzania,Africa,11,1
+IRN,Iran,Asia,10,1
+PHL,Philippines,Asia,10,1
+SDN,Sudan,Africa,10,1
+COD,"Congo, The Democratic Republic of the",Africa,10,0
+KEN,Kenya,Africa,10,0
+MOZ,Mozambique,Africa,10,0
+NGA,Nigeria,Africa,10,0
+UGA,Uganda,Africa,10,0
+IDN,Indonesia,Asia,9,1
+VNM,Vietnam,Asia,9,1
+AGO,Angola,Africa,9,0
+TGO,Togo,Africa,8,2
+AUS,Australia,Oceania,8,1

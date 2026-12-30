@@ -1,0 +1,21 @@
+city,country,Continent,District,Population,share_of_country_pct
+Mumbai (Bombay),India,Asia,Maharashtra,10500000,1.04
+Seoul,South Korea,Asia,Seoul,9981619,21.31
+São Paulo,Brazil,South America,São Paulo,9968485,5.86
+Shanghai,China,Asia,Shanghai,9696300,0.76
+Jakarta,Indonesia,Asia,Jakarta Raya,9604900,4.53
+Karachi,Pakistan,Asia,Sindh,9269265,5.92
+Istanbul,Turkey,Asia,Istanbul,8787958,13.2
+Ciudad de México,Mexico,North America,Distrito Federal,8591309,8.69
+Moscow,Russian Federation,Europe,Moscow (City),8389200,5.71
+New York,United States,North America,New York,8008278,2.88
+Tokyo,Japan,Asia,Tokyo-to,7980230,6.3
+Peking,China,Asia,Peking,7472000,0.58
+London,United Kingdom,Europe,England,7285000,12.22
+Delhi,India,Asia,Delhi,7206704,0.71
+Cairo,Egypt,Africa,Kairo,6789479,9.92
+Teheran,Iran,Asia,Teheran,6758845,9.98
+Lima,Peru,South America,Lima,6464693,25.19
+Chongqing,China,Asia,Chongqing,6351600,0.5
+Bangkok,Thailand,Asia,Bangkok,6320174,10.29
+Santafé de Bogotá,Colombia,South America,Santafé de Bogotá,6260862,14.79

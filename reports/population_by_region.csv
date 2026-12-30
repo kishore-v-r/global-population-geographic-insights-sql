@@ -1,0 +1,26 @@
+Continent,Region,countries,population,world_share_pct,avg_life_expectancy
+Asia,Eastern Asia,8,1507328000,24.8,75.3
+Asia,Southern and Central Asia,14,1490776000,24.52,61.4
+Asia,Southeast Asia,11,518541000,8.53,64.4
+South America,South America,14,345780000,5.69,70.9
+North America,North America,5,309632000,5.09,75.8
+Europe,Eastern Europe,10,307026000,5.05,69.9
+Africa,Eastern Africa,20,246999000,4.06,50.8
+Africa,Western Africa,17,221672000,3.65,52.7
+Asia,Middle East,18,188380700,3.1,70.6
+Europe,Western Europe,9,183247600,3.01,78.3
+Africa,Northern Africa,7,173266000,2.85,65.4
+Europe,Southern Europe,15,144674200,2.38,76.5
+North America,Central America,8,135221000,2.22,71.0
+Africa,Central Africa,9,95652000,1.57,50.3
+Europe,British Islands,2,63398500,1.04,77.3
+Africa,Southern Africa,5,46886000,0.77,44.8
+North America,Caribbean,24,38140000,0.63,73.1
+Europe,Nordic Countries,7,24166400,0.4,78.3
+Oceania,Australia and New Zealand,5,22753100,0.37,78.8
+Europe,Baltic Countries,3,7561900,0.12,69.0
+Oceania,Melanesia,5,6472000,0.11,67.1
+Oceania,Polynesia,10,633050,0.01,70.7
+Oceania,Micronesia,7,543000,0.01,68.1
+Antarctica,Antarctica,5,0,0.0,
+Oceania,Micronesia/Caribbean,1,0,0.0,

@@ -1,0 +1,8 @@
+Continent,countries,population,population_share_pct,avg_life_expectancy,surface_area_km2
+Asia,51,3705025700,60.95,67.4,31881005.0
+Africa,58,784475000,12.91,52.6,30250377.0
+Europe,46,730074600,12.01,75.1,23049134.0
+North America,37,482993000,7.95,73.0,24214470.0
+South America,14,345780000,5.69,70.9,17864926.0
+Oceania,28,30401150,0.5,69.7,8564294.0
+Antarctica,5,0,0.0,,13132101.0
